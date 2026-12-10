@@ -1,0 +1,211 @@
+{
+  "settings": {
+    "brandName": "Xander's",
+    "heroTitle": "REFINED BITES.\nFRESH PALETTES.",
+    "motto": "Good Food. Good Mood.",
+    "heroSubtitle": "A little something wonderful, made fresh for you.",
+    "coverImage": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=1800&q=85",
+    "theme": "dark",
+    "publicUrl": "http://localhost:50000",
+    "footerNote": "Fresh ingredients. Thoughtful cooking. Memorable moments."
+  },
+  "categories": [
+    {
+      "id": "popular",
+      "name": "Popular",
+      "subtitle": "Customer favourites",
+      "icon": "sparkles",
+      "sortOrder": 1
+    },
+    {
+      "id": "sweets",
+      "name": "All Day Sweets",
+      "subtitle": "Because life is better sweet",
+      "icon": "cake",
+      "sortOrder": 2
+    },
+    {
+      "id": "seafood",
+      "name": "Seafood Main",
+      "subtitle": "Fresh from the ocean, straight to your plate",
+      "icon": "fish",
+      "sortOrder": 3
+    }
+  ],
+  "items": [
+    {
+      "id": "dish-01",
+      "categoryId": "popular",
+      "name": "Grilled Herb Chicken",
+      "description": "Tender grilled chicken with aromatic herbs, roasted baby potatoes and a bright garden dressing.",
+      "price": 1150,
+      "image": "https://images.unsplash.com/photo-1532550907401-a500c9a57435?auto=format&fit=crop&w=900&q=85",
+      "tags": [
+        "Chef favourite",
+        "Protein rich"
+      ],
+      "available": true,
+      "sortOrder": 1
+    },
+    {
+      "id": "dish-02",
+      "categoryId": "popular",
+      "name": "Paneer Tikka",
+      "description": "Smoky, marinated paneer grilled until golden, served with mint chutney and seasonal accompaniments.",
+      "price": 1050,
+      "image": "https://images.unsplash.com/photo-1567188040759-fb8a883dc6d8?auto=format&fit=crop&w=900&q=85",
+      "tags": [
+        "Vegetarian",
+        "House special"
+      ],
+      "available": true,
+      "sortOrder": 2
+    },
+    {
+      "id": "dish-03",
+      "categoryId": "popular",
+      "name": "Korean Noodles Bowl",
+      "description": "A comforting bowl of noodles tossed in a savoury Korean-inspired sauce with crisp vegetables.",
+      "price": 1250,
+      "image": "https://images.unsplash.com/photo-1569718212165-3a8278d5f624?auto=format&fit=crop&w=900&q=85",
+      "tags": [
+        "Spicy option"
+      ],
+      "available": true,
+      "sortOrder": 3
+    },
+    {
+      "id": "dish-04",
+      "categoryId": "popular",
+      "name": "Pasta Alfredo",
+      "description": "Silky parmesan cream sauce folded through perfectly cooked pasta, finished with herbs.",
+      "price": 1100,
+      "image": "https://images.unsplash.com/photo-1473093295043-cdd812d0e601?auto=format&fit=crop&w=900&q=85",
+      "tags": [
+        "Vegetarian"
+      ],
+      "available": true,
+      "sortOrder": 4
+    },
+    {
+      "id": "dish-05",
+      "categoryId": "sweets",
+      "name": "Chocolate Lava Cake",
+      "description": "A warm, rich chocolate cake with a soft molten centre. Best enjoyed slowly.",
+      "price": 450,
+      "image": "https://images.unsplash.com/photo-1606313564200-e75d5e30476c?auto=format&fit=crop&w=900&q=85",
+      "tags": [
+        "Bestseller",
+        "Contains dairy"
+      ],
+      "available": true,
+      "sortOrder": 1
+    },
+    {
+      "id": "dish-06",
+      "categoryId": "sweets",
+      "name": "Raspberry Cheesecake",
+      "description": "Creamy baked cheesecake with a buttery biscuit base and a bright raspberry finish.",
+      "price": 480,
+      "image": "https://images.unsplash.com/photo-1533134242443-d4fd215305ad?auto=format&fit=crop&w=900&q=85",
+      "tags": [
+        "Contains dairy"
+      ],
+      "available": true,
+      "sortOrder": 2
+    },
+    {
+      "id": "dish-07",
+      "categoryId": "sweets",
+      "name": "Caramel Delight",
+      "description": "A delicate caramel dessert with a soft centre and a little crunch in every bite.",
+      "price": 460,
+      "image": "https://images.unsplash.com/photo-1578985545062-69928b1d9587?auto=format&fit=crop&w=900&q=85",
+      "tags": [
+        "House special"
+      ],
+      "available": true,
+      "sortOrder": 3
+    },
+    {
+      "id": "dish-08",
+      "categoryId": "sweets",
+      "name": "Fruit Tart",
+      "description": "A crisp pastry shell filled with smooth vanilla cream and topped with fresh seasonal fruit.",
+      "price": 420,
+      "image": "https://images.unsplash.com/photo-1488477181946-6428a0291777?auto=format&fit=crop&w=900&q=85",
+      "tags": [
+        "Seasonal"
+      ],
+      "available": true,
+      "sortOrder": 4
+    },
+    {
+      "id": "dish-09",
+      "categoryId": "seafood",
+      "name": "Grilled Prawns",
+      "description": "Juicy prawns grilled with garlic, lemon and herbs, served with a fresh side salad.",
+      "price": 1350,
+      "image": "https://images.unsplash.com/photo-1565680018434-b513d5e5fd47?auto=format&fit=crop&w=900&q=85",
+      "tags": [
+        "Seafood"
+      ],
+      "available": true,
+      "sortOrder": 1
+    },
+    {
+      "id": "dish-10",
+      "categoryId": "seafood",
+      "name": "Fish & Chips",
+      "description": "Golden, crisp fish with seasoned chips and a house-made dipping sauce.",
+      "price": 1250,
+      "image": "https://images.unsplash.com/photo-1519708227418-c8fd9a32b7a2?auto=format&fit=crop&w=900&q=85",
+      "tags": [
+        "Seafood"
+      ],
+      "available": true,
+      "sortOrder": 2
+    },
+    {
+      "id": "dish-11",
+      "categoryId": "seafood",
+      "name": "Tandoori Salmon",
+      "description": "Salmon marinated in fragrant tandoori spices and cooked until tender and flaky.",
+      "price": 1400,
+      "image": "https://images.unsplash.com/photo-1467003909585-2f8a72700288?auto=format&fit=crop&w=900&q=85",
+      "tags": [
+        "Seafood",
+        "Chef favourite"
+      ],
+      "available": true,
+      "sortOrder": 3
+    },
+    {
+      "id": "dish-12",
+      "categoryId": "seafood",
+      "name": "Creamy Prawn Pasta",
+      "description": "Prawns and pasta in a delicate cream sauce with garlic, herbs and parmesan.",
+      "price": 1300,
+      "image": "https://images.unsplash.com/photo-1551183053-bf91a1d81141?auto=format&fit=crop&w=900&q=85",
+      "tags": [
+        "Seafood"
+      ],
+      "available": true,
+      "sortOrder": 4
+    },
+    {
+      "id": "dish-h0i8xqt",
+      "name": "Pasta Panini",
+      "description": "Brocolli, Parmesan Cheese",
+      "price": 100,
+      "categoryId": "sweets",
+      "image": "/uploads/1796927103815-45db96f6-5782-4bf6-83af-a06a482012c5.png",
+      "tagsText": "Chef's Special",
+      "available": true,
+      "sortOrder": 99,
+      "tags": [
+        "Chef's Special"
+      ]
+    }
+  ]
+}
